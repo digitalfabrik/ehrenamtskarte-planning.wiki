@@ -1,6 +1,8 @@
-* User Story: English, terms from glossary
-* Technical Task: English, terms from glossary
-* Bug report: English, terms from glossary
-* Content of repositories: English, terms from glossary
-* Other: German, terms from glossary
+* User Story: English
+* Technical Task: English
+* Bug report: English
+* Content of repositories: English
 * Chat: German
+* Other: German
+
+ terms from [glossary](https://github.com/ehrenamtskarte/planning/blob/main/glossary.md)
